@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sindhana ♡ II B.Sc. Computer Science Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Cute Hearts Background Container -->
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <header>
+    <div class="header-content">
+      <div class="cute-badge">✨ Welcome to My Cute Coding Space ✨</div>
+      <h1>♡ Sindhana ♡</h1>
+      <p class="subtitle">II B.Sc. Computer Science • Vivekanandha College</p>
+      <p class="header-email">
+        💌 <a href="mailto:ssindhandhanvijiyan@gmail.com">ssindhandhanvijiyan@gmail.com</a>
+      </p>
+      <div class="header-buttons">
+        <button id="love-btn" class="btn-pink">Send Cute Love 💖</button>
+        <button id="theme-toggle" class="btn-outline">Switch to Soft Pink Mode 🌸</button>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">♡ About</a>
+    <a href="#education">🎓 Education</a>
+    <a href="#skills">✨ Skills</a>
+    <a href="#projects">💻 Projects</a>
+    <a href="#contact">💌 Contact</a>
+  </nav>
+
+  <main class="container">
+    <section id="about">
+      <h2>♡ About Me ♡</h2>
+      <p>
+        Hi there! I am <strong>Sindhana</strong>, a passionate <strong>II B.Sc. Computer Science</strong>
+        student at <strong>Vivekanandha College</strong>. After completing my 12th standard, I fell in
+        love with creative web design, basic programming, and building cute, user-friendly software
+        projects! 🌸
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>🎓 My Education</h2>
+      <div class="edu-item">
+        <h3>B.Sc. Computer Science (2nd Year — Pursuing) ✨</h3>
+        <p>Vivekanandha College</p>
+      </div>
+      <div class="edu-item">
+        <h3>Higher Secondary (12th Standard — Completed) 🌸</h3>
+        <p>Completed with Computer Science &amp; Mathematics foundation</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>✨ Technical &amp; Basic Computer Skills ✨</h2>
+
+      <h3 class="skill-category">💖 Programming &amp; Web Basics</h3>
+      <div class="skills-grid">
+        <span class="skill-badge">HTML5 (Basic)</span>
+        <span class="skill-badge">CSS3 (Basic)</span>
+        <span class="skill-badge">JavaScript (Basic)</span>
+        <span class="skill-badge">C Programming (Basic)</span>
+        <span class="skill-badge">C++ (Basic)</span>
+        <span class="skill-badge">Python (Basic)</span>
+        <span class="skill-badge">Java (Basic)</span>
+      </div>
+
+      <h3 class="skill-category">🌷 Database &amp; Core Concepts</h3>
+      <div class="skills-grid">
+        <span class="skill-badge">SQL &amp; DBMS Basics</span>
+        <span class="skill-badge">Data Structures Basics</span>
+        <span class="skill-badge">Object-Oriented Programming (OOP)</span>
+        <span class="skill-badge">Operating Systems Basics</span>
+      </div>
+
+      <h3 class="skill-category">🎀 Tools &amp; Office Productivity</h3>
+      <div class="skills-grid">
+        <span class="skill-badge">MS Word</span>
+        <span class="skill-badge">MS Excel</span>
+        <span class="skill-badge">MS PowerPoint</span>
+        <span class="skill-badge">VS Code &amp; Notepad++</span>
+        <span class="skill-badge">Git &amp; GitHub Basics</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>💻 Academic &amp; Cute Lab Projects</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-category="all">All ✨</button>
+        <button class="filter-btn" data-category="web">Web 🌸</button>
+        <button class="filter-btn" data-category="software">C / C++ / Python 💖</button>
+      </div>
+
+      <div id="project-list">
+        <article class="project-card" data-category="web">
+          <h3>🌸 Cute Pink &amp; Black Portfolio Website</h3>
+          <p>Responsive personal portfolio webpage crafted with basic HTML5, CSS3, and JavaScript animations.</p>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <h3>💖 Student Marks &amp; Grade Calculator</h3>
+          <p>Basic Python/C program that calculates total marks, percentage, and pass/fail grades.</p>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <h3>🎀 Simple Library Book Record Program</h3>
+          <p>Basic C++ console application to add, search, and display book details neatly.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>💌 Contact Me</h2>
+      <div class="contact-info">
+        <p><strong>Name:</strong> Sindhana ♡</p>
+        <p><strong>Qualification:</strong> 12th Completed | Pursuing II B.Sc. Computer Science</p>
+        <p><strong>College:</strong> Vivekanandha College</p>
+        <p><strong>Email:</strong> <a href="mailto:ssindhandhanvijiyan@gmail.com">ssindhandhanvijiyan@gmail.com</a></p>
+      </div>
+
+      <form id="contact-form">
+        <input type="text" id="sender-name" placeholder="Your Sweet Name ✨" required />
+        <input type="email" id="sender-email" placeholder="Your Email Address 💌" required />
+        <textarea id="sender-message" rows="4" placeholder="Write a cute message for Sindhana... 🌸" required></textarea>
+        <button type="submit" class="btn-primary">Send Message 💖</button>
+      </form>
+      <p id="form-status" class="status-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with 💖 by Sindhana | &copy; <span id="year"></span> II B.Sc. Computer Science | ssindhandhanvijiyan@gmail.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
